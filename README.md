@@ -1,14 +1,24 @@
-# Matheus Vinícius
+# Hi, I'm Matheus Góes 👋
 
-Software Engineer :computer:
-<br><br>
-![Instagram Badge](https://img.shields.io/badge/-Instagram-orange?style=flat-square&logo=Instagram&logoColor=white&link=https://www.instagram.com/matheusgoes.dev/)
-![Linkedin Badge](https://img.shields.io/badge/-Linkedin-orange?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/matheusvmg/)
+**Senior Software Engineer** with 6+ years of experience building web, mobile and backend products in the TypeScript ecosystem, from native iOS apps to federated GraphQL APIs.
 
-I’m a Software Engineer with over 4 years of experience specializing in mobile and web development.
+### What I do
+- **Full stack:** Node.js, TypeScript, React and GraphQL, owning features end to end on a microservices platform with a federated GraphQL API layer.
+- **Web:** React, Next.js and Vite. Design systems, performance and SEO for high-traffic applications.
+- **Mobile:** Swift (UIKit, SwiftUI, watchOS) and React Native, including migrating a native iOS app to cross-platform.
+- **Architecture:** clean architecture, modernizing legacy systems, technical leadership and AI-assisted development workflows.
 
-I have a strong background in Swift and TypeScript, building native iOS applications with UIKit and cross-platform apps with React Native. 
+### Highlights
+- Built the design system for a large-scale auto financing platform for **GM Financial** and led its upgrade from Node.js 14 to 22.
+- Worked on the **Minha Claro Móvel** app for **Claro**: refactored critical modules, migrated it to React Native and built the iOS library of its design system ([Mondrian](https://mondrian.claro.com.br/comunidade)).
+- Led the iOS team and built an Apple Watch app with SwiftUI.
 
-On the web development side, I have experience building modern web applications using React.js, Next.js, and Vite, ensuring high performance and maintainability. I follow best practices in state management (Redux, Context API) and work with authentication solutions like Keycloak and Firebase.
+### Products I've built
+- **[RelatoEDU AI](https://relatoedu.com.br):** AI-powered SaaS that writes individual early-childhood education reports from teachers' notes.
+- **[Recibify](https://recibify.goesoftware.com.br):** expense tracker that imports receipts and categorizes spending automatically.
+- **[Ninar](https://ninar.goesoftware.com.br):** iOS baby-routine tracker with on-device AI and voice logging, plus Siri and Shortcuts integration.
 
-I have experience about building scalable systems, optimizing performance, and delivering user-centric experiences. My approach emphasizes clean architecture, maintainability, and best coding practices, whether working on frontend interfaces, backend logic, or full-stack solutions.
+### Tech stack
+`TypeScript` `JavaScript` `Node.js` `NestJS` `GraphQL` `React` `Next.js` `React Native` `Swift` `SwiftUI` `PostgreSQL` `Prisma` `Redux` `Firebase` `Keycloak` `AWS` `CI/CD`
+
+📫 [LinkedIn](https://www.linkedin.com/in/matheusvmg/) · goes.software.dev@gmail.com
